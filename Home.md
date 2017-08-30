@@ -10,3 +10,4 @@ Please refer to [Manual](http://iric-solver-dev-manual.readthedocs.io/en/latest/
 
 The information about adding or modifying iriclib functions are as follows:
 
+* [Using PHP scripts for generating implementations](https://github.com/i-RIC/iriclib/wiki/Using-PHP-scripts-for-generating-implementations)
