@@ -24,7 +24,7 @@ Run `make_iric_ftoc.php`, and paste the output to `iric_ftoc.c`, to setup FORTRA
 Please not that the output of `make_iric_ftoc.php` is not "perfect", so you have to keep the implementation of
 the following functions, that are implemented manually.
 
-*
-*
-*
-*
+* iric_check_cancel_f
+* cg_iric_read_bc_indices_mul_f
+* iric_geo_riversurvey_read_name_f
+* cg_iric_read_bc_indices_f
